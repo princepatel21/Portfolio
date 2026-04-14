@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My IT Portfolio</title>
+  <style>
+    :root{
+      --bg1:#0b1020;
+      --bg2:#111a33;
+      --card:rgba(255,255,255,0.07);
+      --text:#e6edf7;
+      --muted:#aab6cc;
+      --accent:#5eead4;
+      --accent2:#60a5fa;
+      --border:rgba(255,255,255,0.14);
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: "Segoe UI", Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 10% -10%, #1e3a8a55, transparent 60%),
+        radial-gradient(800px 450px at 90% 0%, #14b8a655, transparent 60%),
+        linear-gradient(140deg, var(--bg1), var(--bg2));
+      min-height:100vh;
+    }
+
+    .container{
+      width:min(960px, 92%);
+      margin:auto;
+      padding:32px 0 40px;
+    }
+
+    .glass{
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+
+    header{
+      text-align:center;
+      padding:28px 20px;
+      margin-bottom:18px;
+    }
+
+    .emoji{
+      font-size:52px;
+      margin-bottom:6px;
+    }
+
+    h1{
+      margin:8px 0 6px;
+      font-size:clamp(1.7rem, 3.4vw, 2.4rem);
+      letter-spacing:.4px;
+    }
+
+    .role{
+      color:var(--muted);
+      margin:0;
+    }
+
+    section{
+      padding:20px;
+      margin:14px 0;
+    }
+
+    h2{
+      margin:0 0 12px;
+      font-size:1.2rem;
+      color:#dff7ff;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+
+    p{margin:0;color:var(--text)}
+    .muted{color:var(--muted)}
+
+    .skills{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      padding:0;
+      margin:0;
+      list-style:none;
+    }
+
+    .skills li{
+      padding:8px 12px;
+      border:1px solid var(--border);
+      border-radius:999px;
+      background:rgba(255,255,255,.04);
+      font-size:.93rem;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap:12px;
+    }
+
+    .project{
+      padding:14px;
+      border-radius:12px;
+      border:1px solid var(--border);
+      background:rgba(255,255,255,.03);
+      transition:.2s ease;
+    }
+
+    .project:hover{
+      transform: translateY(-3px);
+      border-color:#7dd3fc88;
+    }
+
+    .project h3{
+      margin:0 0 6px;
+      font-size:1rem;
+      color:#e8f5ff;
+    }
+
+    .project p{
+      margin:0;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    .contact-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:12px;
+    }
+
+    .btn{
+      display:inline-block;
+      text-decoration:none;
+      color:#0b1220;
+      font-weight:600;
+      padding:9px 14px;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      transition:.2s ease;
+    }
+
+    .btn:hover{transform:translateY(-2px); filter:brightness(1.05);}
+
+    footer{
+      text-align:center;
+      color:var(--muted);
+      margin-top:18px;
+      font-size:.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="glass">
+      <div class="emoji">💻🧠🚀</div>
+      <h1>Prince Patel</h1>
+      <p class="role">IT Student • Web Developer • Problem Solver</p>
+    </header>
+
+    <section class="glass">
+      <h2>✨ About Me</h2>
+      <p>
+        I enjoy building modern web applications and solving real-world problems with clean code.
+        I focus on learning, creating, and improving every day.
+      </p>
+    </section>
+
+    <section class="glass">
+      <h2>🛠️ Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+        <li>Java (Basics)</li><li>MySQL</li><li>Git</li><li>GitHub</li>
+      </ul>
+    </section>
+
+    <section class="glass">
+      <h2>📁 Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Portfolio Website</h3>
+          <p>Personal website to showcase profile, skills, and work.</p>
+        </article>
+        <article class="project">
+          <h3>Student Management App</h3>
+          <p>Basic CRUD app for student records and attendance.</p>
+        </article>
+        <article class="project">
+          <h3>To-Do List App</h3>
+          <p>Task manager with add, edit, delete, and status tracking.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="glass">
+      <h2>📬 Contact</h2>
+      <p class="muted">Email: princu77779900@gmail.com</p>
+      
+    </section>
+
+    <footer>© 2026 Prince Patel</footer>
+  </div>
+</body>
+</html>
